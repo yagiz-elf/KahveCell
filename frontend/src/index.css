@@ -1,0 +1,85 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #111827;
+  background: #f8fafc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { margin: 0; min-height: 100%; }
+body { min-height: 100vh; background: linear-gradient(135deg, #fff7ed 0%, #f8fafc 100%); }
+a { color: inherit; text-decoration: none; }
+button, input, select { font: inherit; }
+
+.app-shell { min-height: 100vh; display: flex; flex-direction: column; }
+.topbar { display: flex; justify-content: space-between; align-items: center; padding: 16px 24px; background: white; border-bottom: 1px solid #e5e7eb; }
+.brand { display: flex; align-items: center; gap: 8px; font-weight: 700; color: #7c2d12; }
+.nav-links { display: flex; gap: 16px; align-items: center; }
+.nav-links a, .ghost-btn { color: #374151; background: transparent; border: none; cursor: pointer; }
+.content { flex: 1; padding: 24px; }
+.empty-state, .card, .form-card { background: white; border: 1px solid #e5e7eb; border-radius: 16px; padding: 24px; box-shadow: 0 10px 40px rgba(15, 23, 42, 0.05); }
+.actions { display: flex; gap: 12px; margin-top: 16px; }
+.primary-btn, .secondary-btn { padding: 10px 14px; border-radius: 999px; font-weight: 600; }
+.primary-btn { background: #7c2d12; color: white; }
+.secondary-btn { background: #f3f4f6; color: #111827; }
+.footer { display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; padding: 16px 24px; color: #6b7280; font-size: 0.95rem; border-top: 1px solid #e5e7eb; background: white; }
+.grid { display: grid; gap: 16px; }
+.grid.two { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.card-list { display: grid; gap: 12px; }
+.card { display: flex; justify-content: space-between; align-items: center; }
+.form-card { max-width: 480px; margin: 0 auto; display: grid; gap: 12px; }
+.form-card input, .form-card select { padding: 10px 12px; border-radius: 10px; border: 1px solid #d1d5db; }
+.small { color: #6b7280; font-size: 0.95rem; }
+.map-shell { height: 100%; min-height: 420px; border-radius: 16px; overflow: hidden; border: 1px solid #e5e7eb; }
+.badge { display: inline-flex; padding: 6px 10px; border-radius: 999px; background: #fff7ed; color: #9a2c0f; font-weight: 600; font-size: 0.9rem; }
+.home-layout { display: grid; grid-template-columns: 1fr 1.15fr; gap: 20px; align-items: start; }
+.home-sidebar { display: grid; gap: 12px; }
+.home-card-header { align-items: center; }
+.search-box { display: flex; align-items: center; gap: 8px; padding: 10px 12px; background: white; border: 1px solid #e5e7eb; border-radius: 999px; }
+.search-box input { border: none; outline: none; width: 100%; }
+.shop-card { display: flex; justify-content: space-between; align-items: center; gap: 12px; background: white; border: 1px solid #e5e7eb; border-radius: 16px; padding: 14px; }
+.shop-meta { display: flex; gap: 12px; margin-top: 6px; color: #8a4a22; font-size: 0.9rem; }
+.home-map-card { display: grid; gap: 10px; }
+.map-hint { display: flex; align-items: center; gap: 8px; color: #8a4a22; font-size: 0.95rem; }
+.detail-header { align-items: center; gap: 12px; }
+.detail-badges { display: flex; gap: 8px; flex-wrap: wrap; }
+.menu-group { display: grid; gap: 10px; }
+.menu-group h2 { margin: 0; font-size: 1.05rem; color: #7c2d12; }
+.product-card { display: flex; justify-content: space-between; align-items: center; gap: 12px; background: white; border: 1px solid #e5e7eb; border-radius: 16px; padding: 14px; }
+.product-actions { display: flex; align-items: center; gap: 10px; }
+.price-pill { display: inline-flex; padding: 8px 10px; border-radius: 999px; background: #fef3c7; color: #92400e; font-weight: 600; }
+.order-layout { display: grid; gap: 16px; }
+.order-card { align-items: start; gap: 20px; }
+.option-stack { display: grid; gap: 10px; min-width: min(280px, 100%); }
+.option-group { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 12px; border: 1px solid #e5e7eb; border-radius: 12px; background: #fffaf5; }
+.option-group select, .option-group input { margin-left: auto; }
+.checkbox-row { justify-content: space-between; }
+.credit-card { align-items: center; }
+.column { flex-direction: column; align-items: flex-start; }
+.qr-card { display: grid; justify-items: center; gap: 14px; text-align: center; }
+.qr-shell { display: inline-flex; padding: 16px; border: 3px solid #7c2d12; border-radius: 24px; background: white; }
+.status-pill { display: inline-flex; padding: 8px 14px; border-radius: 999px; font-weight: 700; }
+.success-state { display: grid; gap: 8px; padding: 24px; border-radius: 16px; background: #f0fdf4; color: #166534; }
+.history-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; background: white; border: 1px solid #e5e7eb; border-radius: 16px; padding: 14px; }
+.history-meta { display: flex; align-items: center; gap: 10px; }
+.subscription-shell { gap: 16px; }
+.subscription-summary { align-items: center; }
+.subscription-status { display: grid; gap: 6px; }
+.plan-grid { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.plan-card { display: grid; gap: 12px; background: white; border: 1px solid #e5e7eb; border-radius: 16px; padding: 16px; }
+.plan-features { margin: 0; padding-left: 18px; color: #6b7280; }
+.error-state { padding: 12px 14px; border-radius: 12px; background: #fef2f2; color: #b91c1c; }
+.modal-backdrop { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.45); display: grid; place-items: center; padding: 20px; z-index: 30; }
+.modal-card { width: min(420px, 100%); background: white; border-radius: 16px; padding: 20px; display: grid; gap: 12px; }
+.shop-owner-shell { display: grid; gap: 16px; }
+.tab-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.tab-btn { padding: 8px 12px; border-radius: 999px; border: 1px solid #e5e7eb; background: #f9fafb; cursor: pointer; }
+.tab-btn.active { background: #7c2d12; color: white; }
+.owner-order-card { display: grid; gap: 10px; background: white; border: 1px solid #e5e7eb; border-radius: 16px; padding: 14px; }
+.owner-order-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+@media (max-width: 900px) { .home-layout { grid-template-columns: 1fr; } .map-shell { min-height: 320px; } .product-card, .detail-header, .order-card { flex-direction: column; align-items: flex-start; } .product-actions { width: 100%; justify-content: space-between; } .history-row { flex-direction: column; align-items: flex-start; } .subscription-summary { flex-direction: column; align-items: flex-start; } }
